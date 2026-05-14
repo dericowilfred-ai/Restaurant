@@ -1,0 +1,143 @@
+/*--- Global Styles ---*/
+:root {
+    --primary-color: #BF1109;
+    --orange-color: #FFB200;
+    --white-color: #ffffff;
+    --dark-bg: #0C0C1C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif; /* Add a default font */
+}
+
+body {
+    background: black;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+span {
+    color: var(--primary-color);
+}
+
+/*--- Header Section ---*/
+.transparent-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+.primary-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.main-menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-menu ul li {
+    margin: 0 15px;
+}
+
+.main-menu ul li a {
+    color: white;
+    font-weight: 500;
+}
+
+.main-menu ul li a:hover {
+    color: var(--primary-color);
+}
+
+.theme-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-weight: 700;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.theme-btn:hover {
+    background-color: #a00e07;
+}
+
+/*--- Hero Section ---*/
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: #050505;
+    overflow: hidden;
+}
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.tag-line {
+    color: var(--orange-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    /* Optional: adds a slight float animation */
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
